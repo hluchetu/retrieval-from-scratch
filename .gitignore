@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+
+# Generated extraction artifacts and local experiments
+work/
+tmp/
+output/

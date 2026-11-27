@@ -1,0 +1,39 @@
+{
+  "2004.04906v3": [
+    {
+      "old": "dualencoder",
+      "new": "dual-encoder",
+      "expected_count": 1,
+      "source_pages": [1],
+      "reason": "The rendered PDF shows a semantic hyphen across a visual line break."
+    },
+    {
+      "old": "LuceneBM25",
+      "new": "Lucene-BM25",
+      "expected_count": 1,
+      "source_pages": [1],
+      "reason": "The rendered PDF shows a semantic hyphen across a visual line break."
+    },
+    {
+      "old": "highdimensional",
+      "new": "high-dimensional",
+      "expected_count": 1,
+      "source_pages": [1],
+      "reason": "The rendered PDF shows a semantic hyphen across a visual line break."
+    },
+    {
+      "old": "opendomain",
+      "new": "open-domain",
+      "expected_count": 2,
+      "source_pages": [1, 10],
+      "reason": "The paper consistently uses the compound term open-domain; both joined occurrences originate at PDF line breaks."
+    },
+    {
+      "old": "finetuned",
+      "new": "fine-tuned",
+      "expected_count": 1,
+      "source_pages": [1],
+      "reason": "The rendered PDF shows a semantic hyphen across a visual line break."
+    }
+  ]
+}

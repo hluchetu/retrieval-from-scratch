@@ -1,0 +1,12 @@
+[
+  {
+    "query": "replace with a real corpus question",
+    "expected_source": "example-document.txt",
+    "expected_text_contains": "replace with exact wording from the document"
+  },
+  {
+    "query": "replace with another corpus question",
+    "expected_source": "another-document.txt",
+    "expected_text_contains": "replace with another exact passage"
+  }
+]
